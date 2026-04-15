@@ -1,0 +1,399 @@
+/* Gaya dasar untuk semua elemen */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Gaya untuk body halaman */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f0f2f5;
+}
+
+/* Gaya untuk header (judul halaman) */
+.header {
+    background: #2c6e9e;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* Gaya untuk wadah konten */
+.container {
+    padding: 20px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* Gaya dasar untuk semua tombol */
+.btn {
+    display: inline-block;
+    padding: 8px 15px;
+    margin: 5px;
+    border-radius: 5px;
+    text-decoration: none;
+    color: white;
+    font-size: 14px;
+    border: none;
+    cursor: pointer;
+}
+
+/* Efek saat kursor di atas tombol */
+.btn:hover {
+    opacity: 0.8;
+}
+
+/* Warna tombol biru */
+.btn-tambah { background: #2c6e9e; }
+.btn-edit { background: #2c6e9e; }
+.btn-info { background: #2c6e9e; }
+.btn-primary { background: #2c6e9e; }
+.btn-success { background: #2c6e9e; }
+
+/* Warna tombol merah */
+.btn-hapus { background: #dc3545; }
+.btn-logout { background: #dc3545; }
+.btn-danger { background: #dc3545; }
+
+/* Tombol yang tidak aktif */
+.btn-disabled {
+    background: #6c757d;
+    padding: 8px 15px;
+    border-radius: 5px;
+    color: white;
+    border: none;
+    cursor: not-allowed;
+}
+
+/* Form upload dalam satu baris */
+.form-upload {
+    display: inline-block;
+}
+
+/* Input file */
+.input-file {
+    display: inline-block;
+    width: auto;
+    padding: 5px;
+    margin: 0 5px 0 0;
+}
+
+/* Untuk kartu status pengerjaan user */
+.status-detail {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.status-detail span {
+    text-align: center;
+    flex: 1;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.status-detail small {
+    display: block;
+    font-size: 11px;
+    font-weight: normal;
+    margin-top: 5px;
+}
+
+.status-open {
+    color: red;
+}
+
+.status-progress {
+    color: orange;
+}
+
+.status-done {
+    color: green;
+}
+
+/* Wadah untuk kartu statistik */
+.card-wrapper {
+    display: flex;
+    gap: 15px;
+    margin: 20px 0;
+    flex-wrap: wrap;
+}
+
+/* Gaya kartu statistik */
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    flex: 1;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Judul di dalam kartu */
+.card b {
+    display: block;
+    margin-bottom: 10px;
+    font-size: 14px;
+    color: #666;
+}
+
+/* Angka di dalam kartu */
+.card span {
+    font-size: 28px;
+    font-weight: bold;
+    color: #2c6e9e;
+}
+
+/* Gaya tabel */
+table {
+    width: 100%;
+    background: white;
+    border-collapse: collapse;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Header tabel */
+th {
+    background: #2c6e9e;
+    color: white;
+    padding: 12px;
+    text-align: left;
+}
+
+/* Isi tabel */
+td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+}
+
+/* Efek saat kursor di atas baris tabel */
+tr:hover {
+    background: #f5f5f5;
+}
+
+/* Halaman login dan register */
+.auth-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: #ffffff;
+}
+
+/* Kotak login dan register */
+.auth-box, .register-box {
+    background: white;
+    padding: 30px;
+    width: 350px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* Judul login dan register */
+.auth-box h2, .register-box h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #2c6e9e;
+}
+
+/* Input form login dan register */
+.auth-box input, .register-box input,
+.auth-box select, .register-box select {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+/* Tombol login dan register */
+.auth-box button, .register-box button {
+    width: 100%;
+    padding: 10px;
+    background: #2c6e9e;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+/* Efek hover tombol login */
+.auth-box button:hover, .register-box button:hover {
+    background: #1e4d6f;
+}
+
+/* Teks di bawah form login */
+.auth-box p, .register-box p {
+    text-align: center;
+    margin-top: 15px;
+}
+
+/* Link di login dan register */
+.auth-box a, .register-box a {
+    color: #2c6e9e;
+    text-decoration: none;
+}
+
+/* Layout 2 kolom untuk dashboard admin */
+.main {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+/* Bagian kiri dashboard admin */
+.content {
+    flex: 2;
+    min-width: 300px;
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Judul di bagian kiri */
+.content b {
+    display: block;
+    margin-bottom: 10px;
+    font-size: 16px;
+    color: #2c6e9e;
+}
+
+/* Sidebar khusus daftar user */
+.sidebar-user {
+    flex: 0.8;
+    min-width: 200px;
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    max-height: 400px;
+    overflow-y: auto;
+}
+
+.sidebar-user b {
+    display: block;
+    margin-bottom: 10px;
+    color: #2c6e9e;
+}
+
+.sidebar-user table {
+    font-size: 13px;
+    width: 100%;
+}
+
+.sidebar-user th, .sidebar-user td {
+    padding: 8px;
+    text-align: left;
+}
+
+.sidebar-user th {
+    background: #2c6e9e;
+    color: white;
+}
+
+/* Input form tambah/edit tugas */
+form input, form textarea, form select {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+/* Tombol simpan form */
+form button {
+    width: 100%;
+    padding: 10px;
+    background: #2c6e9e;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Efek hover tombol simpan */
+form button:hover {
+    background: #1e4d6f;
+}
+
+/* Pesan notifikasi sukses */
+.alert-success {
+    background: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 5px;
+}
+
+/* Pesan notifikasi error */
+.alert-error {
+    background: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 5px;
+}
+
+/* Teks di tengah */
+.text-center { text-align: center; }
+
+/* Sel deskripsi biar tidak melebar */
+.deskripsi-cell {
+    max-width: 300px;
+    word-wrap: break-word;
+}
+
+/* Info format file */
+.info-file {
+    font-size: 11px;
+    color: #666;
+    display: block;
+    margin-top: 5px;
+}
+
+/* Modal untuk pop up gambar (layar gelap) */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.9);
+}
+
+/* Gambar di dalam modal */
+.modal-content {
+    margin: auto;
+    display: block;
+    max-width: 90%;
+    max-height: 90%;
+    margin-top: 50px;
+}
+
+/* Tombol close (X) pada modal */
+.close {
+    position: absolute;
+    top: 20px;
+    right: 40px;
+    color: white;
+    font-size: 45px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.close:hover {
+    color: #bbb;
+}
+
